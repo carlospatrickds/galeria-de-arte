@@ -1,0 +1,38 @@
+[
+  {
+    "id": "AC-001",
+    "title": "",
+    "artist": "",
+    "technique": "",
+    "dimensions": "",
+    "year": "",
+    "description": "",
+    "price": null,
+    "availability": "sob_consulta",
+    "image": "assets/AC-001.png"
+  },
+  {
+    "id": "AC-002",
+    "title": "",
+    "artist": "",
+    "technique": "",
+    "dimensions": "",
+    "year": "",
+    "description": "",
+    "price": null,
+    "availability": "sob_consulta",
+    "image": "assets/AC-002.png"
+  },
+  {
+    "id": "AC-003",
+    "title": "",
+    "artist": "",
+    "technique": "",
+    "dimensions": "",
+    "year": "",
+    "description": "",
+    "price": null,
+    "availability": "sob_consulta",
+    "image": "assets/AC-003.png"
+  }
+]
